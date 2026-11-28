@@ -63,15 +63,6 @@ export const gifts: Gift[] = [
     category: 'Accesorios',
   },
   {
-    id: 'nintendo-switch-2',
-    title: 'Nintendo Switch 2',
-    description: '**Nintendo Switch 2** edición estándar.',
-    image: '/images/nintendo-switch-2.jpg',
-    storeUrl:
-      'https://www.costco.com.mx/Electronicos/Videojuegos/Nintendo-Switch/Nintendo-Switch-2-Standard-Edition/p/697937',
-    category: 'Gaming',
-  },
-  {
     id: 'zelda-ocarina-of-time-switch-2',
     title: 'The Legend of Zelda: Ocarina of Time (Switch 2)',
     description: '**The Legend of Zelda: Ocarina of Time** para Nintendo Switch 2.',
